@@ -88,8 +88,8 @@ Jetty / javaOptions ++= Seq(
 //  "-Dotel.resource.providers.gcp.enabled=true",
 //  "-Dotel.traces.exporter=google_cloud_trace",
 //  "-Dotel.metrics.exporter=google_cloud_monitoring",
-//  "-javaagent:.kube/extraJars/opentelemetry-javaagent-2.12.0.jar",
-//  "-Dotel.javaagent.extensions=.kube/extraJars/exporter-auto-0.33.0-alpha-shaded.jar",
+//  "-javaagent:.kube/extraJars/opentelemetry-javaagent-2.34.0.jar",
+//  "-Dotel.javaagent.extensions=.kube/extraJars/exporter-auto-0.37.0-alpha-shaded.jar",
 
 //  local
   "-Dotel.exporter.otlp.insecure=true",
@@ -138,7 +138,7 @@ libraryDependencies in ThisBuild ++= {
   val shiroVersion     = "1.2.2"
   val scalaTestVersion = "3.3.0-SNAP4"
   val otelVersion      = "1.56.0"
-  val otelAgentVersion = "2.22.0"
+  val otelAgentVersion = "2.34.0"
 
   Seq(
     "net.liftweb"           %% "lift-webkit"             % liftVersion,
